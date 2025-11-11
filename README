@@ -1,0 +1,10 @@
+envctl - Streamlined Environment Path Management for Linux                      
+
+Designed to simplify path management and dependency version control,               
+making development workflows smoother on Linux platforms.
+
+先完成add,init,version,list几个功能
+
+然后是
+    use(添加或者替换path, 如果没有参数提供就使用tui进行设置),
+    set(允许使用提前设置好的配置一键设置),
