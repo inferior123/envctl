@@ -10,3 +10,6 @@ making development workflows smoother on Linux platforms.
     mkset(生成一键配置文件),
     set(允许使用提前设置好的配置一键设置),
     update(检查各个目录还是否存在，如果不存在就直接删掉)
+
+    能不能同时管理库和工具呢?大家都是路径
+    PATH and LD_LIBRARY_PATH
